@@ -1,0 +1,9 @@
+[package]
+name = "SimpleNFT"
+version = "0.0.1"
+
+[addresses]
+SimpleNFT = "0xABCD"
+
+[dependencies]
+MoveStdlib = { git = "https://github.com/move-language/move", subdir = "language/move-stdlib", rev = "main" }
